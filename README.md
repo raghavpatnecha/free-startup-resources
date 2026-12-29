@@ -220,10 +220,12 @@ If you have another additional awesome free resource, please feel free to add it
 - Web3Canvas: PSD Freebies, HTML Snippets, Inspirations & Tutorials.
 - SketchAppResources: Free graphical resources.
 - Placeit Freebies: Freebies delivered right to your Dropbox.
+- [**File For Freelance**](https://freedl.pages.dev/): Free downloads of design elements, templates, freeware and code (small number of premium items).
 
 # Color Pickers
 - [**Material Palette**](https://www.materialpalette.com/): Generate & export your Material Design color palette.
 - [**New Flat UI Color Picker**](https://www.flatuicolorpicker.com/): Best flat colors for UI design.
+- 
 - [**Flat UI Colors**](https://flatuicolors.com/): Beautiful flat colors.
 - [**Coolors**](https://coolors.co/): Super fast color schemes generator for cool designers.
 - [**Skala Color**](https://bjango.com/mac/skalacolor/): An extraordinary color picker for designers and developers.
