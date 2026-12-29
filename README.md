@@ -220,6 +220,7 @@ If you have another additional awesome free resource, please feel free to add it
 - Web3Canvas: PSD Freebies, HTML Snippets, Inspirations & Tutorials.
 - SketchAppResources: Free graphical resources.
 - Placeit Freebies: Freebies delivered right to your Dropbox.
+- [**File For Freelance**](https://freedl.pages.dev/): Free downloads of design elements, templates, freeware and code (small number of premium items).
 
 # Color Pickers
 - [**Material Palette**](https://www.materialpalette.com/): Generate & export your Material Design color palette.
